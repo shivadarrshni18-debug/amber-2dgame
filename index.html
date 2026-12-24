@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#160e0a"><meta name="description" content="Amber Micrometer — a touch-friendly precision puzzle in fossilized amber caves.">
+<title>AMBER MICROMETER — The Fossil Vault</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+</head>
+<body><main class="shell">
+<header class="top"><a class="brand" href="#"><span class="sigil">A</span><span>THE FOSSIL VAULT<small>PRECISION LABORATORY</small></span></a><div class="topright"><span class="pulse"></span> FIELD SIMULATION <b>G1334</b></div></header>
+<section class="hero"><div class="eyebrow">AMBER STUDIES <i> / </i> INTERACTIVE EXPEDITION</div><h1>AMBER <em>MICROMETER</em></h1><p>Calibrate the impossible. Guide the ancient. Keep the resin moving.</p></section>
+<section class="game">
+<div class="hud"><div><small>LEVEL</small><strong id="level">01 <span>/ 02</span></strong></div><div><small>MARBLES SAVED</small><strong id="saved">0 <span>/ 1</span></strong></div><div><small>RESIN PRESSURE</small><strong id="pressure">CALM</strong></div><div><small>TIME</small><strong id="timer">90.0</strong></div></div>
+<div class="scene"><canvas id="game" width="960" height="560" aria-label="Amber cave puzzle game"></canvas>
+<div class="welcome" id="welcome"><div class="welcome-card"><div class="eyebrow">FIELD NOTE 1334 — FIRST CONTACT</div><h2>Precision is<br><em>everything.</em></h2><p>Turn the micrometer to align each bridge. Tap the mirror switch to redirect the marble. Keep clear of hardening resin.</p><div class="how"><span>01 <b>CALIBRATE</b><small>Match the gold marker</small></span><span>02 <b>REDIRECT</b><small>Toggle mirror panels</small></span><span>03 <b>DELIVER</b><small>Guide every marble home</small></span></div><button class="goldbtn" id="start">ENTER THE VAULT <span>↗</span></button></div></div>
+<div class="result" id="result"><div class="welcome-card"><div class="eyebrow" id="resultTag">FIELD REPORT</div><h2 id="resultTitle">Reading secured.</h2><p id="resultCopy"></p><button class="goldbtn" id="resultBtn">CONTINUE <span>↗</span></button></div></div>
+<div class="notice" id="notice"></div></div>
+<div class="console">
+<div class="dialbox"><div class="dialhead"><span>MICROMETER / THIMBLE</span><b id="dialValue">45°</b></div><input id="dial" type="range" min="0" max="100" value="45" aria-label="Micrometer calibration"><div class="scale"><span>0°</span><span>CALIBRATE</span><span>100°</span></div></div>
+<div class="switchbox"><span>MIRROR PANEL</span><button id="mirror" class="switch" aria-pressed="false"><i></i><b>OFF</b></button></div>
+<div class="actions"><button id="launch" class="launch">RELEASE MARBLE <span>↗</span></button><button id="reset" class="reset" aria-label="Reset level">↻</button></div>
+</div>
+<div class="mobiletip">Drag the dial • Tap mirror • Release marble</div>
+</section>
+<section class="notes"><article><span>01 / INSTRUMENT</span><h3>Screw-thimble calibration</h3><p>Fine-tune the dial until its reading matches the bridge alignment marker. Small adjustments matter.</p></article><article><span>02 / OPTICS</span><h3>45° mirror rotation</h3><p>Toggle the mirror panel to redirect the marble through the cave's angled passage.</p></article><article><span>03 / HAZARD</span><h3>Hardening resin</h3><p>Watch the amber drips. Their paths change, and a collision costs precious time.</p></article></section>
+<footer><span>THE FOSSIL VAULT © 2026</span><span>G1334 · AMBER MICROMETER</span></footer>
+</main><script src="game.js"></script></body></html>
